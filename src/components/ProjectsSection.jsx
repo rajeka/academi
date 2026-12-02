@@ -44,6 +44,14 @@ const projects = [
     url: "https://web-production-595083a1.up.railway.app/",
   },
   {
+    title: "EventHub",
+    description:
+      "EventHub is a web-based event management and ticketing platform that connects event organizers with attendees. Organizers can create, publish, update, and manage events, while attendees can explore upcoming events, view event details, and book tickets or register for events through a user-friendly interface. \r\n\
+      Build with Python and Django powering the backend. Application data is persisted in a PostgreSQL DB. \r\n",
+    getImageSrc: () => "/images/photo7.png",
+    url: "https://eventhub-yqid.onrender.com",
+  },
+  {
     title: "Photo Gallery",
     description:
       "A One-stop shop for photographers to share and monetize their photos, allowing them to have a second source of income",
